@@ -1,0 +1,23 @@
+# Sovereign Stack — Python Requirements
+# ========================================
+# Minimal install (always works on Termux):
+#   pip install flask requests numpy
+#
+# Full install:
+#   pip install -r requirements.txt
+
+# ── Server & API ─────────────────────────────────────────────────
+flask>=3.0.0
+requests>=2.31.0
+
+# ── Scientific Computing ─────────────────────────────────────────
+numpy>=1.24.0
+
+# ── Market Scraper (Agmarknet) ───────────────────────────────────
+pandas>=2.0.0
+lxml>=4.9.0          # HTML table parsing
+
+# ── Geospatial (optional — skip on low-RAM devices) ─────────────
+# shapely>=2.0.0     # polygon operations (built-in fallback available)
+# rasterio>=1.3.0    # satellite COG reading (Lambda only, not needed locally)
+# pystac-client>=0.7.0  # STAC catalog queries (Lambda only)

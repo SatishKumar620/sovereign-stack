@@ -1,0 +1,24 @@
+# Sovereign Stack - Python Dependencies
+# =======================================
+# Install: pip install -r requirements.txt
+
+# Core scientific computing
+numpy>=1.24.0
+pandas>=2.0.0
+requests>=2.31.0
+
+# HTML parsing for Agmarknet scraper
+lxml>=4.9.0
+
+# Geospatial (for Lambda satellite processing - requires GDAL system library)
+# On Lambda: use Docker image with GDAL pre-installed
+# On local dev: conda install -c conda-forge rasterio gdal
+rasterio>=1.3.0           ; sys_platform != "win32"
+pystac-client>=0.7.0      ; sys_platform != "win32"
+shapely>=2.0.0            ; sys_platform != "win32"
+
+# AWS Lambda deployment
+boto3>=1.28.0             # For S3 uploads (pre-installed in Lambda environment)
+
+# Optional: for local development server
+flask>=3.0.0              # If running as local API server instead of Lambda
